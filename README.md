@@ -57,7 +57,6 @@ which artwork backend jam.nvim detected.
     -- Optional, for high-resolution artwork:
     -- { "3rd/image.nvim", opts = {} },
   },
-  cmd = { "Jam" },
   opts = {
     providers = {
       spotify = {
