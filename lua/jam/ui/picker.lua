@@ -419,8 +419,8 @@ local function open_items(provider, config, title, results_title, items, search_
         map("n", "<Esc>", back_to_search)
         map("i", "<C-q>", queue)
         map("n", "<C-q>", queue)
-        map("i", "<C-p>", pause)
-        map("n", "<C-p>", pause)
+        map("i", "<M-p>", pause)
+        map("n", "<M-p>", pause)
         return true
       end,
     })
@@ -557,8 +557,8 @@ function M.open(provider, config, opts)
         end
         map("i", "<C-q>", queue)
         map("n", "<C-q>", queue)
-        map("i", "<C-p>", pause)
-        map("n", "<C-p>", pause)
+        map("i", "<M-p>", pause)
+        map("n", "<M-p>", pause)
         return true
       end,
     })

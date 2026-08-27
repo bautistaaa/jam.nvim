@@ -57,7 +57,6 @@ which artwork backend jam.nvim detected.
     -- Optional, for high-resolution artwork:
     -- { "3rd/image.nvim", opts = {} },
   },
-  cmd = { "Jam" },
   opts = {
     providers = {
       spotify = {
@@ -206,7 +205,7 @@ Picker mappings:
 | --- | --- |
 | `<CR>` | Open a collection or play the selected track/episode |
 | `<C-q>` | Add selection to queue |
-| `<C-p>` | Pause playback |
+| `<M-p>` | Pause playback |
 | `<Esc>` | Return from a collection to the original search |
 
 Selecting an album opens its tracks in disc and track order. Selecting an artist
