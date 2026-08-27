@@ -205,7 +205,7 @@ Picker mappings:
 | --- | --- |
 | `<CR>` | Open a collection or play the selected track/episode |
 | `<C-q>` | Add selection to queue |
-| `<C-p>` | Pause playback |
+| `<M-p>` | Pause playback |
 | `<Esc>` | Return from a collection to the original search |
 
 Selecting an album opens its tracks in disc and track order. Selecting an artist
